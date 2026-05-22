@@ -8,7 +8,7 @@ A typical commit should be no more than 50 characters that clearly summarize the
 
 Example: ``Update README to include project description``
 
-### 2. Use imperative moode
+### 2. Use imperative mood
 
 Write the message as if giving a command
 
