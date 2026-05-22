@@ -34,8 +34,8 @@ Once you have an account, now you can make a **repository**! This is where your 
 To create a GitHub repository
 
 1. In the upper-right corner of any page, select "+", then click **New repository**,
-2. In the "Repository name" box, type whatever name you want your project to have, e.g., "PN trajectories" or "PN systems".
-3. In the "Description" box, type a short description. For example, type "This repository is for my AstroComNYC 2026 project."
+2. In the "Repository name" box, type the name you want your project to have, e.g., "PN trajectories" or "PN systems".
+3. In the "Description" box, type a short description. For example, "This repository is for my AstroComNYC 2026 project."
 4. Select whether your repository will be Public or Private.
 5. Select Add a README file.
 6. Click Create repository.
