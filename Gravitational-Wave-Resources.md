@@ -12,5 +12,5 @@ General introduction to GWs and binary black holes:
 
 ## Codes
 
-* [PostNewtonian.jl](https://github.com/moble/PostNewtonian.jl)
-* [PNpedia](https://github.com/davidtrestini/PNpedia)
+* [PostNewtonian.jl](https://github.com/moble/PostNewtonian.jl), a Julia-based PN code
+* [PNpedia](https://github.com/davidtrestini/PNpedia), a collection of all-known PN expressions
