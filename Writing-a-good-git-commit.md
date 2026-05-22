@@ -12,7 +12,7 @@ Example: ``Update README to include project description``
 
 Write the message as if giving a command
 
-``Fix typo in function documentation`` instead of ``Fixed typo in function documentation``.
+``Fix typo in function documentation`` instead of ``Fixed typo in function documentation.``.
 
 ### 3. Reference issues (when relevant)
 
