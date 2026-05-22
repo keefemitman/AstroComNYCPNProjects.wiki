@@ -20,7 +20,7 @@ If the commit fixes an issue (see [this page](https://docs.github.com/en/issues/
 
 Example: ``Fix bug (#123)``.
 
-### 4. Focus each commit on one task.
+### 4. Focus each commit on one task
 
 Make sure each commit only addresses a single task or issue.
 
