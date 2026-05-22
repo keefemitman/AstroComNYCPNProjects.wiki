@@ -1,1 +1,1 @@
-Welcome to the AstroComNYCPNProjects **Gravitational Wave Resources**! :ocean:
+Welcome to the PN Projects **Gravitational Wave Resources**! :ocean:
