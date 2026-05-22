@@ -67,7 +67,7 @@ But there's much much more to Git than what we've described here. After this tut
 
 Whenever you write code, you need to write it to a file. Consequently, you need a way to open files!
 
-While there's many options for doing this, one of the most user friendly options is VS Code. Check out VS Code's [webpage](https://code.visualstudio.com/) and install it if you want to be new school 👩‍🎤, or check out emacs' [webpage](https://www.gnu.org/software/emacs/) and install it if you want to be old school 👴 (like me!).
+While there's many options for doing this, one of the most user friendly options is VS Code. Check out VS Code's [webpage](https://code.visualstudio.com/) and install it if you want to be new school 👩‍🎤, or check out emacs' [webpage](https://www.gnu.org/software/emacs/) and install it if you want to be old school 👴.
 
 ## Installing Python 🐍
 
