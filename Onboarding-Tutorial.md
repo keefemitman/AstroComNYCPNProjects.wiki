@@ -42,7 +42,7 @@ To create a GitHub repository
 
 ### Installing Git
 
-After all of this, your repository is live and tied to your account. But to work with it, you really want to link it to your local desktop.
+After all of this, your repository is live and tied to your account. But to work with it, you want to link it to your local desktop.
 To do this, you first need to install Git. To install Git, visit [this installation page](https://git-scm.com/install/windows) and follow the instructions associated with your local desktop's system. Once you can run ``git --version`` successfully in your terminal, we can now link your repository to your local desktop. To do this
 
 ### Cloning your repository
