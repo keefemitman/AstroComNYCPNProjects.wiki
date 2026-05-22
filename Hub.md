@@ -1,4 +1,4 @@
-# Welcome to the AstroComNYCPNProjects **Hub**! 🏠
+# Welcome to the PN Projects **Hub**! 🏠
 
 This is the "hub" that we'll use for various wiki's that will be useful over the course of the summer.
 
