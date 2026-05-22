@@ -85,7 +85,7 @@ To install uv, follow the instructions on [this installation page](https://docs.
 
 ## Creating a project environment 🏗️
 
-Once you have uv installed, you can "initialize" a uv project by running ``uv init`` in your repository's directory. This will create a number of files like ``pyproject.toml`` and ``uv.lock`` which keep track of your Python packages. Try adding a Python package, like [numpy](https://numpy.org/), via ``uv add numpy``. Then, open up ``pyproject.toml`` to see that your project now tracks numpy!
+Once you have uv installed, you can "initialize" a uv project by running ``uv init`` in your repository's directory. This will create a number of files like ``pyproject.toml`` and ``uv.lock`` which keep track of your Python packages. Try adding a Python package, like [numpy](https://numpy.org/), via ``uv add numpy``. Then, open ``pyproject.toml`` to see your project tracking numpy!
 
 To learn even more about how to use uv, check out the uv webpage [webpage](https://docs.astral.sh/uv/).
 
