@@ -49,7 +49,7 @@ To do this, you first need to install Git. To install Git, visit [this installat
 
 1. On your GitHub repository's page, click **<> Code**.
 2. Copy the HTTPS link.
-3. Open terminal, and type ``git clone <your copied HTTPS link> <path to where you want the directory/folder to be>``.
+3. Open terminal, and type ``git clone <copied HTTPS link> <path to where you want the repository>``.
 
 The last command will link your GitHub repository to a folder on your local desktop. In fact, if you run ``ls -a`` you can see files like ``.git`` and ``.github`` showing that your directory indeed links to a GitHub repository. Nice!
 
