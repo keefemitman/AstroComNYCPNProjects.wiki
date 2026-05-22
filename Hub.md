@@ -6,4 +6,5 @@ The first one to visit is the [Onboarding Tutorial](https://github.com/keefemitm
 
 All wiki's can be found to the right, or right below:
 * [Onboarding Tutorial](https://github.com/keefemitman/AstroComNYCPNProjects/wiki/Onboarding-Tutorial) 👩‍🏫 👨‍🏫 
+* [Writing a good git commit](https://github.com/keefemitman/AstroComNYCPNProjects/wiki/Writing-a-good-git-commit) ✍️
 * [Gravitational Wave Resources](https://github.com/keefemitman/AstroComNYCPNProjects/wiki/Gravitational-Wave-Resources) 🌊 
