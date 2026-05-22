@@ -1,1 +1,14 @@
-Welcome to the PN Projects **Gravitational Wave Resources**! :ocean:
+# Welcome to the PN Projects **Gravitational Wave Resources**! :ocean:
+
+We'll keep a log of some useful introductory papers and codes related to GWs on this page.
+
+## Papers
+
+General introduction to GWs and binary black holes:
+* [The basic physics of the binary black hole merger GW150914](https://arxiv.org/pdf/1608.01940)
+* Sections 1.1, 1.2, 1.3, 3.1, 3.2, 3.3, 3.4, 3.5, 4.1, 5.1, and 10.1 of [Gravity: Newtonian, Post-Newtonian, Relativistic](https://www.cambridge.org/core/books/gravity/1F0CF38A59B1E51A63C7C3138268BE5D) (if you don't have access through CUNY, let us know!)
+
+## Codes
+
+* [PostNewtonian.jl](https://github.com/moble/PostNewtonian.jl)
+* [PNpedia](https://github.com/davidtrestini/PNpedia)
