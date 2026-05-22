@@ -79,7 +79,7 @@ To write some code and test it out, open up your ``hello_world.py`` file, type `
 
 uv ([webpage](https://docs.astral.sh/uv/)) is a Python package and project manager, i.e., it keeps all of your various Python packages organized and specific to the project that you're working on so that you don't have to worry about running into conflicts when using the same environment for everything that you work on.
 
-Other common tools for managing Python environments and packages include [virtual environments](https://docs.python.org/3/library/venv.html) and [conda](https://anaconda.org/channels/anaconda/packages/conda/overview), but we like uv!
+Other common tools for managing Python environments/packages include [virtual environments](https://docs.python.org/3/library/venv.html) and [conda](https://anaconda.org/channels/anaconda/packages/conda/overview), but we like uv!
 
 To install uv, follow the instructions on [this installation page](https://docs.astral.sh/uv/getting-started/installation/).
 
