@@ -3,12 +3,11 @@
 In this tutorial we'll cover
 * [creating and working with a GitHub account](#creating-and-working-with-a-GitHub-account) 🤖;
 * [installing a file reader](#installing-a-file-reader) 👓;
-* [installing python](#installing-python) 🐍;
+* [installing Python](#installing-python) 🐍;
 * [installing uv](#installing-uv) ⚡;
 * [creating a project environment](#creating-a-project-environment) 🏗️;
-* [writing and running code](#writing-and-running-code) 💻;
 * [note taking](#note-taking) 📓!
-* [Large-language models](#large-language-models) 🧠!
+* [large-language models](#large-language-models) 🧠!
 
 Once you're done here, maybe check out the [Gravitational Wave Resources](https://github.com/keefemitman/AstroComNYCPNProjects/wiki/Gravitational-Wave-Resources) page to learn about GWs! 🌊 
 
@@ -58,7 +57,7 @@ The last command will link your GitHub repository to a folder on your local desk
 
 Inside your local clone of the repository, you can now create a file via, e.g., ``touch hello_world.py`` and "add it" to your repository via ``git add hello_world.py``. This tells Git that you want to keep track of this file. If you run ``git status`` Git will show you that it is now tracking this file. But your GitHub account doesn't know this yet! So you need to "push" it to GitHub. 
 
-To do this, we first need to "commit" this change. To commit the work you've done, run ``git commit -m "<description>"`` where you should replace <description> with a short description of the changes you've made, e.g., "Add hello_world.py" file. Once you've committed your change, you can push it to the cloud by running ``git push``. 
+To do this, we first need to "commit" this change. To commit the work you've done, run ``git commit -m "<description>"`` where you should replace <description> with a short description of the changes you've made, e.g., "Add hello_world.py file". Once you've committed your change, you can push it to the cloud by running ``git push``. 
 
 And _voila_! You've successfully saved your code change and have created a log of the work that you've done.
 
@@ -68,29 +67,27 @@ But there's much much more to Git than what we've described here. After this tut
 
 Whenever you write code, you need to write it to a file. Consequently, you need a way to open files!
 
-While there's many options for doing this, one of the most user friendly options is VSCode. Check out VSCode's [webpage](https://code.visualstudio.com/) and install it if you want to be new school 👩‍🎤, or check out emacs' [webpage](https://www.gnu.org/software/emacs/) and install it if you want to be old school 👴 (like me!).
+While there's many options for doing this, one of the most user friendly options is VS Code. Check out VS Code's [webpage](https://code.visualstudio.com/) and install it if you want to be new school 👩‍🎤, or check out emacs' [webpage](https://www.gnu.org/software/emacs/) and install it if you want to be old school 👴 (like me!).
 
-## Installing python 🐍
+## Installing Python 🐍
 
-To install python, the main language we'll be working with, visit [this installation page](https://www.python.org/downloads/) and follow the instructions for your local desktop's system. Once you can successfully run ``python --version``, congratulations! You can use python!
+To install Python, the main language we'll be working with, visit [this installation page](https://www.python.org/downloads/) and follow the instructions for your local desktop's system. Once you can successfully run ``python --version``, congratulations! You can use Python!
 
 To write some code and test it out, open up your ``hello_world.py`` file, type ``print("hello world!")`` and then run ``python hello_world.py``. Did it work?
 
 ## Installing uv ⚡
 
-uv ([webpage](https://docs.astral.sh/uv/)) is a python package and project manager, i.e., it keeps all of your various python packages organized and specific to the project that you're working on so that you don't have to worry about running into conflicts when using the same environment for everything that you work on.
+uv ([webpage](https://docs.astral.sh/uv/)) is a Python package and project manager, i.e., it keeps all of your various Python packages organized and specific to the project that you're working on so that you don't have to worry about running into conflicts when using the same environment for everything that you work on.
 
-Other python package managers are [virtual environments](https://docs.python.org/3/library/venv.html) and [conda](https://anaconda.org/channels/anaconda/packages/conda/overview), but we like uv!
+Other common tools for managing Python environments and packages include [virtual environments](https://docs.python.org/3/library/venv.html) and [conda](https://anaconda.org/channels/anaconda/packages/conda/overview), but we like uv!
 
 To install uv, follow the instructions on [this installation page](https://docs.astral.sh/uv/getting-started/installation/).
 
 ## Creating a project environment 🏗️
 
-Once you have uv installed, you can "initialize" a uv project by running ``uv init`` in your repository's directory. This will create a number of files like ``pyproject.toml`` and ``uv.lock`` which keep track of your python packages. Try adding a python package, like [numpy](https://numpy.org/), via ``uv add numpy``. Then, open up ``pyproject.toml`` to see that your project now tracks numpy!
+Once you have uv installed, you can "initialize" a uv project by running ``uv init`` in your repository's directory. This will create a number of files like ``pyproject.toml`` and ``uv.lock`` which keep track of your Python packages. Try adding a Python package, like [numpy](https://numpy.org/), via ``uv add numpy``. Then, open up ``pyproject.toml`` to see that your project now tracks numpy!
 
-To learn even more about how to us uv, check out the uv webpage [webpage](https://docs.astral.sh/uv/).
-
-## Writing and running code 💻
+To learn even more about how to use uv, check out the uv webpage [webpage](https://docs.astral.sh/uv/).
 
 ## Note taking 📓
 
@@ -101,6 +98,6 @@ Note taking (in addition to code tracking!) is key for keeping track of your res
 
 Pick whichever you like and try to keep a log of the work that you do on a regular basis! (e.g., one log every 1 - 2 days)
 
-## Large-language models 🧠
+## large-language models 🧠
 
-While we completely support the use of large language models, like ChatGPT, Claude, or Gemini, since the point of this project is to _learn_ the fundamentals of astrophysics research, we strongly encourage you to only use these models to ask questions, rather than do tasks for you. For example, asking ChatGPT "how can I integrate a 1D array in python" and then reading through the response to understand how to do so is perfectly acceptable, but we'd like to avoid prompting ChatGPT with things like "write me a code to integrate a 1D array in python" and then just copying the output and pasting it into a file in your repository. Your goal is to learn! Not to generate outputs. Use LLMs carefully!
+While we completely support the use of large language models, like ChatGPT, Claude, or Gemini, since the point of this project is to _learn_ the fundamentals of astrophysics research, we strongly encourage you to only use these models to ask questions, rather than do tasks for you. For example, asking ChatGPT "how can I integrate a 1D array in Python" and then reading through the response to understand how to do so is perfectly acceptable, but we'd like to avoid prompting ChatGPT with things like "write me a code to integrate a 1D array in Python" and then just copying the output and pasting it into a file in your repository. Your goal is to learn! Not to generate outputs. Use LLMs carefully!
