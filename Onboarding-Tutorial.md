@@ -1,4 +1,4 @@
-# Welcome to the AstroComNYCPNProjects **Onboarding tutorial**! 👩‍🏫 👩‍🏫 
+# Welcome to the PN Projects **Onboarding Tutorial**! 👩‍🏫 👩‍🏫 
 
 In this tutorial we'll cover
 * [creating and working with a GitHub account](#creating-and-working-with-a-GitHub-account-🤖) 🤖;
