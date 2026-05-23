@@ -6,7 +6,7 @@ In this tutorial we'll cover
 * [installing Python](#installing-python) 🐍;
 * [installing uv](#installing-uv) ⚡;
 * [creating a project environment](#creating-a-project-environment) 🏗️;
-* [note taking](#note-taking) 📓!
+* [note taking](#note-taking) 📓;
 * [large-language models](#large-language-models) 🧠!
 
 Once you're done here, maybe check out the [Gravitational Wave Resources](https://github.com/keefemitman/AstroComNYCPNProjects/wiki/Gravitational-Wave-Resources) page to learn about GWs! 🌊 
@@ -98,6 +98,6 @@ Note taking (in addition to code tracking!) is key for keeping track of your res
 
 Pick whichever you like and try to keep a log of the work that you do on a regular basis! (e.g., one log every 1 - 2 days)
 
-## large-language models 🧠
+## Large-language models 🧠
 
 While we completely support the use of large language models, like ChatGPT, Claude, or Gemini, since the point of this project is to _learn_ the fundamentals of astrophysics research, we strongly encourage you to only use these models to ask questions, rather than do tasks for you. For example, asking ChatGPT "how can I integrate a 1D array in Python" and then reading through the response to understand how to do so is perfectly acceptable, but we'd like to avoid prompting ChatGPT with things like "write me a code to integrate a 1D array in Python" and then just copying the output and pasting it into a file in your repository. Your goal is to learn! Not to generate outputs. Use LLMs carefully!
