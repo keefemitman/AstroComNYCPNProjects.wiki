@@ -1,6 +1,6 @@
-# Welcome to **Writing a good git commit**! ✍️
+# Welcome to **Writing a Good Git Commit**! ✍️
 
-The main rules to follow for Writing a Good Git Commit are
+The main rules to follow for writing a good git commit are
 
 ### 1. Keep it short and descriptive
 
