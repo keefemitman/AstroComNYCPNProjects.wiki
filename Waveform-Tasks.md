@@ -1,4 +1,4 @@
-# Welcome to the PN Projects **Waveform Tasks** page! 🛠️ 
+# Welcome to the PN Projects **Waveform Tasks** page! 🛠️ 🌊 
 
 On this page, we'll keep track of the weekly tasks for the waveforms project (i.e., Daniel's) that we'll to try to achieve.
 
