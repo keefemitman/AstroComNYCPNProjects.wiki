@@ -5,7 +5,9 @@ On this page, we'll keep track of the weekly tasks for the waveforms project (i.
 ## May 25
 
 - [ ] Go through the [Onboarding Tutorial](https://github.com/keefemitman/AstroComNYCPNProjects/wiki/Onboarding-Tutorial)
-- [ ] Check out some of the papers on the [Gravitational Wave Resources page](https://github.com/keefemitman/AstroComNYCPNProjects/wiki/Gravitational-Wave-Resources), especially the book chapters on solving ODEs
-- [ ] Look through the [PNpedia](https://github.com/davidtrestini/PNpedia) repository; can you find the non-spinning equations for the "binding energy" and the "energy flux" in terms of the PN parameter "x"? What do these correspond to?
+- [ ] Check out some of the papers on the [Gravitational Wave Resources page](https://github.com/keefemitman/AstroComNYCPNProjects/wiki/Gravitational-Wave-Resources), especially the chapters on solving ODEs
+- [ ] Look through [PNpedia](https://github.com/davidtrestini/PNpedia); can you find the non-spinning equations for the "binding energy" and the "energy flux" in terms of the PN parameter "x"? What do these correspond to?
+- [ ] Can you figure out how to write $\frac{dx}{dt}$ in terms of $\frac{dE}{dx}$ and $F_{E}$ for $E$ the binding energy and $F_{E}$ the energy flux? Why do we want to know $\frac{dx}{dt}$?
+- [ ] In [PNpedia](https://github.com/davidtrestini/PNpedia), can you find the formulas for the gravitational wave strain $h$ in terms of the PN parameter $x$?
 
 ## June 1
