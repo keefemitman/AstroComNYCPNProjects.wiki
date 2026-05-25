@@ -12,7 +12,7 @@ In this tutorial we'll cover
 
 Once you're done here, maybe check out the [Gravitational Wave Resources](https://github.com/keefemitman/AstroComNYCPNProjects/wiki/Gravitational-Wave-Resources) page to learn about GWs! 🌊 
 
-## Creating and working with a GitHub account 🤖 
+## Creating and working with a GitHub account
 
 GitHub is a cloud-based platform and hosting service where developers store, manage, and collaborate on code.
 It functions like a massive digital filing cabinet powered by Git—a tracking tool that saves the history of code changes—allowing teams to work together seamlessly without accidentally overwriting each other's work.
