@@ -1,7 +1,7 @@
 # Welcome to the PN Projects **Onboarding Tutorial**! 👩‍🏫 👨‍🏫 
 
 In this tutorial we'll cover
-* [creating and working with a GitHub account](#creating-and-working-with-a-GitHub-account-🤖) 🤖;
+* [creating and working with a GitHub account](#creating-and-working-with-a-github-account) 🤖;
 * [installing a file reader](#installing-a-file-reader) 👓;
 * [installing Python](#installing-python) 🐍;
 * [installing uv](#installing-uv) ⚡;
