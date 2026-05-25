@@ -6,6 +6,7 @@ In this tutorial we'll cover
 * [installing Python](#installing-python) 🐍;
 * [installing uv](#installing-uv) ⚡;
 * [creating a project environment](#creating-a-project-environment) 🏗️;
+* [creating a jupyter kernel and using notebooks](#creating-a-jupyter-kernel-and-using-notebooks) 🌽;
 * [note taking](#note-taking) 📓;
 * [large-language models](#large-language-models) 🧠!
 
@@ -49,7 +50,10 @@ To do this, you first need to install Git. To install Git, visit [this installat
 
 1. On your GitHub repository's page, click **<> Code**.
 2. Copy the HTTPS link.
-3. Open terminal, and type ``git clone <copied HTTPS link> <path to where you want the repository>``.
+3. Open terminal, and type 
+```
+git clone <copied HTTPS link> <path to where you want the repository>
+```
 
 The last command will link your GitHub repository to a folder on your local desktop. In fact, if you run ``ls -a`` you can see files like ``.git`` and ``.github`` showing that your directory indeed links to a GitHub repository. Nice!
 
@@ -87,7 +91,35 @@ To install uv, follow the instructions on [this installation page](https://docs.
 
 Once you have uv installed, you can "initialize" a uv project by running ``uv init`` in your repository's directory. This will create a number of files like ``pyproject.toml`` and ``uv.lock`` which keep track of your Python packages. Try adding a Python package, like [numpy](https://numpy.org/), via ``uv add numpy``. Then, open ``pyproject.toml`` to see your project tracking numpy!
 
+You can run python with your new uv environment by running, e.g., ``uv run python hello_world.py``.
+
 To learn even more about how to use uv, check out the uv webpage [webpage](https://docs.astral.sh/uv/).
+
+## Creating a jupyter kernel and using notebooks 🌽
+
+While you can always just write and test code by working with typing in your python file and running it from your terminal,
+another nice tool for writing and testing code during research is [Jupyter](https://jupyter.org/).
+
+Jupyter, or more specifically Jupyter notebooks, allow you to write and run code in an interactive manner, i.e., in a jupyter notebook
+you can execute one block of code at a time and the notebook will save the local variables so that you don't have to rerun the whole code
+every time you make a subtle change. Furthermore, notebooks let you create plots and interactive tools with much more ease.
+
+Before using a notebook though, you first need to create a "kernel" which is effectively just a python environment for your notebook.
+From your uv environment, we first need to add ``ipykernel``, the package associated with jupyter notebooks, to our "development" environment by running
+```
+uv add --dev ipykernel
+```
+Then, we can create a kernel with
+```
+uv run ipython kernel install --user --env VIRTUAL_ENV $(pwd)/.venv --name=<name of your project>
+```
+Finally, launch your notebook with
+```
+uv run --with jupyter jupyter lab
+```
+and then select the kernel that you just created!
+
+Jupyter notebooks are excellent for exploratory-stage research. But keep in mind that it's easy to introduce bugs into a notebook since you can run each block independently which means that the order you run your blocks in now matters. Whenever you're confident in a result, it's often best practice to port the code over to a standalone python script, rather than keeping it in a notebook.
 
 ## Note taking 📓
 
