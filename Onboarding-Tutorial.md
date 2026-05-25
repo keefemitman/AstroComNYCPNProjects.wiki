@@ -67,7 +67,7 @@ And _voila_! You've successfully saved your code change and have created a log o
 
 But there's much much more to Git than what we've described here. After this tutorial, check out [Writing a Good Git Commit](https://github.com/keefemitman/AstroComNYCPNProjects/wiki/Writing-a-Good-Git-Commit) to learn how to write a useful Git commit and check out [the official GitHub page](https://docs.github.com/en/get-started/start-your-journey/hello-world) (as well as the linked pages) to learn more about how to use Git to the fullest. 
 
-## Installing a file reader 👓
+## Installing a file reader
 
 Whenever you write code, you need to write it to a file. Consequently, you need a way to open files!
 
