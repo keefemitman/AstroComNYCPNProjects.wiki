@@ -73,13 +73,13 @@ Whenever you write code, you need to write it to a file. Consequently, you need 
 
 While there's many options for doing this, one of the most user friendly options is VS Code. Check out VS Code's [webpage](https://code.visualstudio.com/) and install it if you want to be new school 👩‍🎤, or check out emacs' [webpage](https://www.gnu.org/software/emacs/) and install it if you want to be old school 👴.
 
-## Installing Python 🐍
+## Installing Python
 
 To install Python, the main language we'll be working with, visit [this installation page](https://www.python.org/downloads/) and follow the instructions for your local desktop's system. Once you can successfully run ``python --version``, congratulations! You can use Python!
 
 To write some code and test it out, open up your ``hello_world.py`` file, type ``print("hello world!")`` and then run ``python hello_world.py``. Did it work?
 
-## Installing uv ⚡
+## Installing uv
 
 uv ([webpage](https://docs.astral.sh/uv/)) is a Python package and project manager, i.e., it keeps all of your various Python packages organized and specific to the project that you're working on so that you don't have to worry about running into conflicts when using the same environment for everything that you work on.
 
@@ -87,7 +87,7 @@ Other common tools for managing Python environments/packages include [virtual en
 
 To install uv, follow the instructions on [this installation page](https://docs.astral.sh/uv/getting-started/installation/).
 
-## Creating a project environment 🏗️
+## Creating a project environment
 
 Once you have uv installed, you can "initialize" a uv project by running ``uv init`` in your repository's directory. This will create a number of files like ``pyproject.toml`` and ``uv.lock`` which keep track of your Python packages. Try adding a Python package, like [numpy](https://numpy.org/), via ``uv add numpy``. Then, open ``pyproject.toml`` to see your project tracking numpy!
 
@@ -95,7 +95,7 @@ You can run python with your new uv environment by running, e.g., ``uv run pytho
 
 To learn even more about how to use uv, check out the uv webpage [webpage](https://docs.astral.sh/uv/).
 
-## Creating a jupyter kernel and using notebooks 🌽
+## Creating a jupyter kernel and using notebooks
 
 While you can always just write and test code by working with typing in your python file and running it from your terminal,
 another nice tool for writing and testing code during research is [Jupyter](https://jupyter.org/).
@@ -121,7 +121,7 @@ and then select the kernel that you just created!
 
 Jupyter notebooks are excellent for exploratory-stage research. But keep in mind that it's easy to introduce bugs into a notebook since you can run each block independently which means that the order you run your blocks in now matters. Whenever you're confident in a result, it's often best practice to port the code over to a standalone python script, rather than keeping it in a notebook.
 
-## Note taking 📓
+## Note taking
 
 Note taking (in addition to code tracking!) is key for keeping track of your research progress. There are many ways to keep notes, so we'll let you decide how you want to document your work, but a few favorites are:
 
@@ -130,6 +130,6 @@ Note taking (in addition to code tracking!) is key for keeping track of your res
 
 Pick whichever you like and try to keep a log of the work that you do on a regular basis! (e.g., one log every 1 - 2 days)
 
-## Large-language models 🧠
+## Large-language models
 
 While we completely support the use of large language models, like ChatGPT, Claude, or Gemini, since the point of this project is to _learn_ the fundamentals of astrophysics research, we strongly encourage you to only use these models to ask questions, rather than do tasks for you. For example, asking ChatGPT "how can I integrate a 1D array in Python" and then reading through the response to understand how to do so is perfectly acceptable, but we'd like to avoid prompting ChatGPT with things like "write me a code to integrate a 1D array in Python" and then just copying the output and pasting it into a file in your repository. Your goal is to learn! Not to generate outputs. Use LLMs carefully!
