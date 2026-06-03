@@ -11,4 +11,4 @@ On this page, we'll keep track of the weekly tasks for the waveforms project (i.
 - [ ] Understand differential equations in python paper
 - [ ] Write your own differential equation solver and compare it to analytic expectations / using RK45 (`scipy.integrate.solve_ivp`)
 - [ ] Write skeleton code for solving N-body problem
-- [ ] Try solving for $v(t)$ from $dv/dt=Gm/r$
+- [ ] Try solving for $v(t)$ from $dv(t)/dt=Gm/r(t)$
