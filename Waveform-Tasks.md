@@ -11,3 +11,8 @@ On this page, we'll keep track of the weekly tasks for the waveforms project (i.
 - [ ] In [PNpedia](https://github.com/davidtrestini/PNpedia), can you find the formulas for the gravitational wave strain $h$ in terms of the PN parameter $x$?
 
 ## June 1
+
+- [ ] Understand differential equations in python paper
+- [ ] Write your own differential equation solver and compare it to analytic expectations / using RK45
+- [ ] Write skeleton code for solving PN equations
+- [ ] Try solving for $x(t)$ from $dx/dt=F(x)/(dE/dt)(x)$
