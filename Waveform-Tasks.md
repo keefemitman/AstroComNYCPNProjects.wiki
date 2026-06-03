@@ -15,4 +15,4 @@ On this page, we'll keep track of the weekly tasks for the waveforms project (i.
 - [ ] Understand differential equations in python paper
 - [ ] Write your own differential equation solver and compare it to analytic expectations / using RK45 (`scipy.integrate.solve_ivp`)
 - [ ] Write skeleton code for solving PN equations
-- [ ] Try solving for $x(t)$ from $dx/dt=F(x)/(dE/dt)(x)$
+- [ ] Try solving for $x(t)$ from $dx/dt=F(x)/(dE/dx)$
