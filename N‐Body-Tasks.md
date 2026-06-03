@@ -4,7 +4,7 @@ On this page, we'll keep track of the weekly tasks for the waveforms project (i.
 
 ## May 25 - June 1
 
-[ ] Go through the [Onboarding Tutorial](https://github.com/keefemitman/AstroComNYCPNProjects/wiki/Onboarding-Tutorial)
+- [ ] Go through the [Onboarding Tutorial](https://github.com/keefemitman/AstroComNYCPNProjects/wiki/Onboarding-Tutorial)
 
 ## June 1 - ?
 
