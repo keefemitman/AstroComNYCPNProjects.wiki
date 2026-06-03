@@ -1,4 +1,4 @@
-# Welcome to the PN Projects **Goals** page!
+# Welcome to the PN Projects **Goals** page! 🏆 
 
 On this page, we'll keep track of the goals we have for the summer.
 
