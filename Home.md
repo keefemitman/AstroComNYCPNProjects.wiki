@@ -10,7 +10,7 @@ All wiki's can be found to the right, or right below:
 * [Onboarding Tutorial](https://github.com/keefemitman/AstroComNYCPNProjects/wiki/Onboarding-Tutorial) 👩‍🏫 👨‍🏫 
 * [Writing a Good Git Commit](https://github.com/keefemitman/AstroComNYCPNProjects/wiki/Writing-a-Good-Git-Commit) ✍️
 * [Gravitational Wave Resources](https://github.com/keefemitman/AstroComNYCPNProjects/wiki/Gravitational-Wave-Resources) 🌊 
-* [Goals](https://github.com/keefemitman/AstroComNYCPNProjects/wiki/Goals)
+* [Goals](https://github.com/keefemitman/AstroComNYCPNProjects/wiki/Goals) 🏆 
 * [Waveform Tasks](https://github.com/keefemitman/AstroComNYCPNProjects/wiki/Waveform-Tasks) 🛠️ 🌊 (for **Daniel**)
 * [N-Body Tasks](https://github.com/keefemitman/AstroComNYCPNProjects/wiki/N%E2%80%90Body-Tasks) 🛠️ 🌃  (for **Alyana**)
 
